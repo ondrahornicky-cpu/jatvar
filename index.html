@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kamenictví Jatvar Velešín: kámen na míru od roku 1965</title>
+<meta name="description" content="Vyberte si kámen a hned uvidíte, jak bude vypadat na kuchyni, schodech, krbu nebo pomníku.">
+<meta property="og:title" content="Kamenictví Jatvar: vyzkoušejte si svůj kámen">
+<meta property="og:description" content="Vyberte si kámen a hned uvidíte, jak bude vypadat na kuchyni, schodech, krbu nebo pomníku.">
+<meta property="og:image" content="https://ondrahornicky-cpu.github.io/jatvar/img/kuchyn1.jpg">
+<link rel="icon" href="img/mono.svg">
+<style>
+@font-face{font-family:H;src:url(fonts/h.woff2);font-display:swap;unicode-range:U+0-FF,U+2013-201E}
+@font-face{font-family:H;src:url(fonts/h-ext.woff2);font-display:swap;unicode-range:U+100-2AF}
+@font-face{font-family:T;src:url(fonts/t.woff2);font-weight:400 700;font-display:swap;unicode-range:U+0-FF,U+2013-201E}
+@font-face{font-family:T;src:url(fonts/t-ext.woff2);font-weight:400 700;font-display:swap;unicode-range:U+100-2AF}
+:root{--g:#203528;--g2:#2d4837;--c:#e3dfd4;--p:#f3f1eb;--r:#d62839;--i:#1d2520;--m:#5b645d;--x:max(20px,calc((100vw - 1280px)/2))}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:400 17px/1.6 T,system-ui,sans-serif;color:var(--i);background:var(--p)}
+h1,h2,h3{font-family:H,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,3.5vw,52px)}h2{font-size:clamp(31px,4vw,54px)}h3{font-size:25px}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:0;border-radius:4px;background:var(--r);color:#fff;font-weight:650;text-decoration:none;transition:background .2s}
+.b:hover{background:#b81d2d}.b.s{background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}.b.s:hover{background:#0001}
+#dov{background:var(--g);color:#fff;text-align:center;padding:8px 20px;font-size:15px}
+header{position:sticky;top:0;z-index:9;background:var(--p);display:flex;align-items:center;gap:30px;padding:12px var(--x);border-bottom:1px solid #0001}
+header img{height:34px;width:auto}nav{display:flex;gap:28px;margin-left:auto}nav a{text-decoration:none;font-weight:550}nav a:hover{color:var(--r)}
+header .b{min-height:44px;padding:8px 18px;white-space:nowrap}
+/* nástroj */
+#kamen{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:44px;padding:34px 0 0 var(--x);align-items:stretch}
+.ov{display:flex;flex-direction:column;gap:20px;padding-bottom:34px}
+.ov>p{color:var(--m)}
+.co{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1.5px solid var(--g);border-radius:4px;overflow:hidden}
+.co button{border:0;background:none;min-height:46px;padding:6px 2px;font-weight:600;font-size:16px}.co button+button{border-left:1.5px solid var(--g)}
+.co [aria-pressed=true]{background:var(--g);color:#fff}
+.ton{display:flex;gap:18px;font-size:16px}.ton button{border:0;background:none;padding:8px 0;color:var(--m);border-bottom:2px solid transparent}.ton [aria-pressed=true]{color:var(--i);border-color:var(--r);font-weight:600}
+.vz{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.vz button{padding:0;border:0;aspect-ratio:1;border-radius:3px;background-size:cover;box-shadow:inset 0 0 0 1px #0002;transition:transform .15s}
+.vz button:hover{transform:scale(1.08)}.vz [aria-pressed=true]{outline:3px solid var(--r);outline-offset:2px}
+.sc{position:relative;min-height:600px;background:#d8d3c7;overflow:hidden}
+.sc svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity .18s}
+.jm{position:absolute;left:22px;bottom:22px;background:var(--p);padding:12px 18px;border-radius:4px;line-height:1.25}
+.jm b{display:block;font:400 25px/1.15 H,serif}.jm span{font-size:15px;color:var(--m)}
+.tv{position:absolute;right:22px;bottom:22px;display:flex;background:var(--p);border-radius:4px;overflow:hidden}.tv[hidden]{display:none}
+.tv button{border:0;background:none;padding:12px 16px;min-height:46px;font-weight:600}.tv [aria-pressed=true]{background:var(--g);color:#fff}
+.dr{font-size:15px!important}
+section{padding:96px var(--x)}
+/* práce */
+.ph{display:flex;justify-content:space-between;align-items:end;gap:24px 40px;flex-wrap:wrap;margin-bottom:34px}
+.fi{display:flex;flex-wrap:wrap;gap:6px 22px}.fi button{border:0;background:none;padding:9px 0;border-bottom:2px solid transparent;color:var(--m);font-weight:550}.fi [aria-pressed=true]{color:var(--i);border-color:var(--r)}
+.ga{columns:3;column-gap:14px}.ga figure{margin:0 0 14px;break-inside:avoid;position:relative;overflow:hidden;border-radius:3px}
+.ga img{width:100%;height:auto}.ga figcaption{padding:8px 0 6px;font-size:15px;color:var(--m)}
+/* opravy */
+.op{background:var(--g);color:#fff;display:grid;grid-template-columns:1fr 1.25fr;gap:60px}
+.op p{color:#d5dcd6}.op>div>p{margin:20px 0 28px;max-width:46ch}
+.op dl{margin:0}.op dl div{padding:22px 0;border-top:1px solid #fff3}.op dl div:last-child{border-bottom:1px solid #fff3}.op dt{font:400 25px/1.2 H,serif}.op dd{margin:6px 0 0;color:#d5dcd6}
+/* rodina */
+.ro{background:var(--c);display:grid;grid-template-columns:1fr 1fr;gap:20px 70px;padding-bottom:0;align-items:end}
+.ro .t{padding-bottom:80px}.ro .t p{margin-top:20px;max-width:54ch}.ro img{width:min(100%,500px);margin:auto auto 0}
+.le{background:var(--c);padding-top:0;padding-bottom:0}
+.le ol{list-style:none;margin:0;padding:44px 0 72px;display:grid;grid-template-columns:repeat(5,1fr);gap:28px;border-top:1.5px solid var(--g)}
+.le b{display:block;font:400 36px/1 H,serif;margin-bottom:10px}.le li{font-size:16px;line-height:1.5}
+.re{display:grid;grid-template-columns:1.6fr 1fr;gap:60px}.re blockquote{margin:0}.re blockquote p{font:400 clamp(22px,2.3vw,31px)/1.35 H,serif}.re blockquote.n p{font-size:22px}.re cite{display:block;margin-top:16px;font-style:normal;color:var(--m)}.re .n+.n{margin-top:34px}
+/* poptávka */
+.po{background:var(--g);color:#fff;display:grid;grid-template-columns:1fr 1.15fr;gap:60px}
+.po .v{display:flex;gap:16px;align-items:center;margin-top:30px}.po .v i{width:92px;height:92px;border-radius:3px;background-size:cover;flex:none}.po .v b{display:block;font:400 25px/1.2 H,serif}
+.po ol{padding:0;margin:34px 0 0;list-style:none}.po ol li{padding:12px 0;border-top:1px solid #fff3;color:#d5dcd6}
+form{background:var(--p);color:var(--i);border-radius:4px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{font-weight:600;font-size:16px;display:block}label input,label select,label textarea{display:block;width:100%;margin-top:6px;min-height:50px;padding:11px 13px;border:1.5px solid #a9aea6;border-radius:4px;background:#fff;font-weight:400;font-size:17px}
+.w{grid-column:1/-1}form .b{width:100%}form small{color:var(--m);font-size:15px}
+/* kontakt */
+.ko{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.ko h2{grid-column:1/-1}.ko h3{margin-bottom:10px}.ko a{font-weight:600}.ko .te{font:400 28px/1.3 H,serif;text-decoration:none;display:block}
+footer{padding:26px var(--x);border-top:1px solid #0002;color:var(--m);font-size:15px}
+.bar{display:none}
+@media(max-width:1080px){nav{display:none}header .b{margin-left:auto}#kamen{grid-template-columns:1fr;gap:20px;padding:26px 0 0}.ov{padding:0 20px;display:contents}.ov>*{margin:0 20px}.sc{order:2;min-height:0;aspect-ratio:4/3}.ov h1{order:0}.ov .pp{order:0}.co{order:1}.ton{order:3}.vz{order:4}.ov .b{order:5}.dr{order:6}
+.vz{grid-template-columns:repeat(auto-fill,minmax(48px,1fr))}
+section{padding-top:72px;padding-bottom:72px}.op,.po,.re,.ro{grid-template-columns:1fr;gap:36px}.ro .t{padding-bottom:0}.ro{padding-bottom:0}.ga{columns:2}.le ol{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){header{padding:9px 20px}header img{height:29px}#kamen{gap:16px}.jm{left:10px;top:10px;bottom:auto;padding:7px 12px}.jm b{font-size:20px}.jm span{font-size:14px}.tv{right:10px;bottom:auto;top:10px}.tv button{padding:8px 11px;min-height:42px;font-size:15px}
+.ga{column-gap:10px}.ga figure{margin-bottom:10px}.ko{grid-template-columns:1fr;gap:28px}form{padding:22px 18px}form .b{grid-column:1/-1}.le ol{grid-template-columns:1fr;gap:20px}.le li{display:grid;grid-template-columns:92px 1fr}.le b{font-size:30px;margin:0}
+.po{padding-left:0;padding-right:0}.po>div{padding:0 20px}form{border-radius:0}
+.bar{position:fixed;z-index:8;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.5fr;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:var(--p);border-top:1px solid #0002}.bar .b{min-height:48px;padding:8px}footer{padding-bottom:100px}header .b{display:none}header{justify-content:space-between}header::after{content:"Velešín, od roku 1965";font-size:15px;color:var(--m)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="dov" hidden>Do 4. 1. 2027 máme dovolenou. Poptávku klidně pošlete už teď, ozveme se hned po ní.</div>
+<header><a href="#kamen"><img src="img/logo.svg" alt="Jatvar" width="128" height="36"></a>
+<nav><a href="#kamen">Vyzkoušet kámen</a><a href="#prace">Naše práce</a><a href="#opravy">Opravy</a><a href="#rodina">O nás</a><a href="#kontakt">Kontakt</a></nav><a class="b" href="tel:+420602168707">602 168 707</a></header>
+<main>
+<div id="kamen">
+ <div class="ov">
+  <h1>Podívejte se na svůj kámen dřív, než ho vyřízneme</h1>
+  <p class="pp">Kuchyně, schody, krby i pomníky na míru. Rodinné kamenictví z Velešína, od roku 1965.</p>
+  <div class="co" role="group" aria-label="Co chcete z kamene"></div>
+  <div class="ton" role="group" aria-label="Odstín"></div>
+  <div class="vz" role="group" aria-label="Vyberte kámen"></div>
+  <a class="b" href="#poptavka">Poptat tuhle kombinaci</a>
+  <p class="dr">Náhled je orientační. Každá deska je jiná, proto kámen vybíráme osobně.</p>
+ </div>
+ <div class="sc"><div id="sv"></div><div class="jm" aria-live="polite"><b></b><span></span></div><div class="tv" role="group" aria-label="Tvar pomníku" hidden></div></div>
+</div>
+
+<section id="prace"><div class="ph"><h2>Co jsme už z kamene vyrobili</h2><div class="fi" role="group" aria-label="Druh práce"></div></div><div class="ga"></div></section>
+
+<section class="op" id="opravy"><div><h2>Starý kámen nemusíte vyhazovat</h2><p>Opravíme i kámen, který už něco zažil. Když je potřeba, odvezeme ho do dílny, opravíme a zase osadíme.</p><a class="b" href="#poptavka" data-co="Oprava kamene">Poptat opravu</a></div>
+<dl><div><dt>Matná a poškrábaná deska</dt><dd>Kuchyňskou desku přeleštíme a vrátíme jí lesk.</dd></div><div><dt>Uražené schody</dt><dd>Opravíme poškozené hrany, aby se po nich zase dalo bezpečně chodit.</dd></div><div><dt>Zašlý pomník nebo parapet</dt><dd>Vyčistíme ho a ošetříme proti vlhkosti.</dd></div><div><dt>Čištění a impregnace</dt><dd>Poradíme a prodáme Vám přípravky, se kterými si kámen udržíte sami.</dd></div></dl></section>
+
+<section class="ro" id="rodina"><div class="t"><h2>S Markétou se domluvíte, Pavel to vyrobí</h2><p>Markéta Nováková převzala firmu v roce 2011 po tatínkovi Janu Tvarohovi. Nejspíš to bude ona, kdo Vám zvedne telefon, a v dílně sama píše a zlatí písmo. Její muž Pavel vede dílnu a je u kamene od roku 1995.</p><p>Na materiál dáváme doživotní záruku, na mechanické díly 15 let. A když je po letech potřeba něco opravit, postaráme se o to.</p></div><img src="img/novakovi.webp" alt="Pavel a Markéta Novákovi" width="412" height="382" loading="lazy"></section>
+<section class="le"><ol><li><b>1965</b><span>Ve Velešíně začíná řemeslné kamenictví.</span></li><li><b>1970</b><span>První velká zakázka: 550 urnových schránek pro hřbitov v Českých Budějovicích. Slouží dodnes.</span></li><li><b>1997</b><span>Začínáme vozit kámen přímo z Itálie a Indie.</span></li><li><b>2007</b><span>Stěhujeme se do větší dílny, pořád ve Velešíně.</span></li><li><b>2020</b><span>Uspěli jsme v soutěži Živnostník roku v Jihočeském kraji.</span></li></ol></section>
+
+<section class="re"><blockquote><p>„Pani u telefonu, ne že by byla jen mimořádně příjemná ale práci nám slíbila druhý den udělat. (…) Práce byla druhého dne bezchybně provedena nad rámec a i za bezkonkurenční cenu.“</p><cite>Petr Hájek, oprava hrobky v Českých Budějovicích</cite></blockquote><div><blockquote class="n"><p>„Jsme velmi spokojeni s jednáním a i provedením našich požadavků.“</p><cite>Lenka Staňková</cite></blockquote><blockquote class="n"><p>„Profesionální, přístup. Ochotní, poradí.“</p><cite>Marie Faturová</cite></blockquote></div></section>
+
+<section class="po" id="poptavka"><div><h2>Napište nám, co chcete z kamene</h2><div class="v"><i></i><span><b></b>Můžete změnit ve formuláři.</span></div><ol><li>Probereme, co potřebujete, a poradíme s kamenem.</li><li>Přijedeme to přesně zaměřit a vyrobíme.</li><li>Dovezeme a osadíme.</li></ol></div>
+<form><label>Co to bude<select id="co"></select></label><label>Kámen<select id="ka"></select></label>
+<label>Rozměry<input id="ro" placeholder="třeba 260 × 60 cm"></label><label>Obec<input id="ob" placeholder="třeba Kaplice" autocomplete="address-level2"></label>
+<label>Jméno<input id="jn" required autocomplete="name"></label><label>Telefon<input id="te" type="tel" required autocomplete="tel"></label>
+<label class="w">Co bychom měli vědět<textarea id="zp" rows="3"></textarea></label>
+<button class="b" value="mail">Poslat e-mailem</button><button class="b s" value="sms">Poslat jako SMS</button><small class="w">Rozměry stačí od oka. Otevře se Vám hotová zpráva, stačí ji odeslat.</small></form></section>
+
+<section class="ko" id="kontakt"><h2>Zastavte se ve Velešíně</h2><div><h3>Dílna</h3><p>U Přehrady 518, 382 32 Velešín<br>Pondělí až pátek 7:00–15:30, jindy po domluvě<br><a href="https://www.google.com/maps/search/?api=1&query=Kamenictv%C3%AD+Jatvar+Vele%C5%A1%C3%ADn" target="_blank" rel="noopener">Ukázat na mapě</a></p></div><div><h3>Markéta Nováková</h3><p>zakázky a domluva</p><a class="te" href="tel:+420602168707">602 168 707</a></div><div><h3>Pavel Novák</h3><p>dílna a technické věci</p><a class="te" href="tel:+420724252440">724 252 440</a></div><p>E-mail <a href="mailto:kamenictvi@jatvar.cz">kamenictvi@jatvar.cz</a></p><p><a href="https://www.instagram.com/kamenictvi.jatvar/" target="_blank" rel="noopener">Instagram</a> a <a href="https://www.facebook.com/kamenictviJatvar/" target="_blank" rel="noopener">Facebook</a></p></section>
+</main>
+<footer>Kamenictví Jatvar, Velešín. Toto je návrh nového webu.</footer>
+<div class="bar"><a class="b s" href="tel:+420602168707">Zavolat</a><a class="b" href="#poptavka">Poptat</a></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// odstín: s světlé, t tmavé, b barevné · výška vzorku při šířce 1100
+const K=[["Belvedere","t",599],["Colonial White","s",613],["Fusion Black","t",599],["Extreme White","s",526],["Marinace Red","b",483],["Via Latea","t",598],["Viscont White","s",572],["Olive Green","b",474],["Cosmic Gold","t",528],["Shivakashi","s",460],["Orion Blue","b",623],["Star Galaxy","t",673],["Bianco Sardo","s",455],["Rosso Vanga","b",403],["Steel Grey","t",499],["Tarn","s",719],["Baltic Brown","b",448],["Aurora India","t",524],["Serizzo","s",530],["Amarelo","b",489],["Emerald Pearl","t",466],["Cinza Antas","s",557],["Tan Brown","b",491],["Marinace Black","t",572]].map(([n,o,h])=>({n,o,h,f:(n=="Marinace Black"?"mariance-black":n.toLowerCase().replace(/ /g,"-"))}));
+const C={k:["Kuchyně","Kuchyňská deska"],s:["Schody","Schody"],r:["Krb","Obklad krbu"],p:["Pomník","Pomník"]},T={r:"Rovný",v:"Vlna",s:"Šikmý"};
+let co="k",ka=K[0],tv="v",ton="";
+const P=(d,f,x="")=>`<path d="${d}" fill="${f}" ${x}/>`,R=(x,y,w,h,f,z="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${z}/>`;
+let pn=0,defs="";
+// plocha z kamene: tvar + posun vzorku + stín nebo světlo
+function S(d,x,y,sh=0,sy=1,sc=1.12){const i="p"+pn++;const w=1100,h=ka.h;defs+=`<pattern id="${i}" patternUnits="userSpaceOnUse" width="${w}" height="${h*2}" patternTransform="translate(${x} ${y}) scale(${sc} ${sc*sy})"><use href="#kv"/></pattern>`;return P(d,`url(#${i})`)+(sh?P(d,sh<0?`rgba(0,0,0,${-sh})`:`rgba(255,255,255,${sh})`):"")}
+const box=(x,y,w,h)=>`M${x} ${y}h${w}v${h}h${-w}z`;
+const Sc={
+k(){let o=R(0,0,1200,660,"#dcd7cb")+R(0,640,1200,260,"#b99c7a");
+ for(let i=0;i<7;i++)o+=P(`M${-200+i*230} 900L${240+i*120} 640`,"none",'stroke="#00000018" stroke-width="3"');
+ o+=S(box(0,250,1200,205),-20,250)+R(0,250,1200,30,"url(#st)");
+ o+=R(0,0,1200,250,"#2a4333");for(let x=200;x<1200;x+=200)o+=R(x-1.5,0,3,250,"#16261c");o+=R(0,244,1200,6,"#fff3d6");
+ o+=S(box(0,455,1200,20),-20,455,.18)+R(0,475,1200,165,"#203528");for(let x=200;x<1200;x+=200)o+=R(x-1.5,475,3,165,"#132019");
+ o+=P("M560 455v-92q0-34 34-34t34 34v14","none",'stroke="#2b2b2b" stroke-width="11" stroke-linecap="round"');
+ o+=R(860,392,16,63,"#c9b28d","rx='3'")+R(884,372,22,83,"#8b6a45","rx='4'")+P("M968 455c-4-40-30-50-34-84 24 8 36 30 38 52 2-34 14-58 40-66-2 36-30 56-34 98z","#53764f")+R(948,425,48,30,"#e9e4d8","rx='4'");
+ o+=P("M130 872h940l40 22H90z","#0003");
+ o+=S("M180 545h840l100 72H80z",60,545-ka.h*.392,.13,.35)+P("M180 545h840l100 72H80z","url(#le)");
+ o+=S(box(80,617,1040,24),60,617-ka.h*1.12,.06)+S(box(80,641,1040,239),60,641-ka.h*1.12,-.12)+R(80,640,1040,3,"#0005")+P(box(80,641,1040,239),"url(#pd)");
+ o+=`<ellipse cx="410" cy="592" rx="92" ry="11" fill="#0004"/>`+`<circle cx="376" cy="541" r="24" fill="#e8b92e"/><circle cx="420" cy="535" r="26" fill="#f0c63d"/><circle cx="452" cy="546" r="22" fill="#dfae22"/>`+P("M320 546h180q-8 46-62 46h-56q-54 0-62-46z","#f5f2ea");
+ for(const x of[330,600,870])o+=R(x-1.5,0,3,120,"#1b1b1b")+P(`M${x-46} 168q0-50 46-50t46 50z`,"#1f1f1f")+`<ellipse cx="${x}" cy="168" rx="46" ry="7" fill="#ffeebf"/>`;return o},
+s(){let o=R(0,0,1200,900,"#e9e4d9")+R(0,770,1200,130,"#a8a296")+R(0,0,1200,470,"#efeae0");
+ o+=R(462,50,276,400,"#c9c2b3")+R(478,66,244,384,"#6d4526")+R(500,90,92,150,"#59371d")+R(608,90,92,150,"#59371d")+R(500,264,200,160,"#59371d")+`<circle cx="702" cy="252" r="8" fill="#d8b877"/>`;
+ o+=R(792,190,30,56,"#26302a","rx='4'")+R(798,200,18,34,"#ffe9b0");
+ let y=450,w=250;for(let i=0;i<5;i++){const a=w+i*50,b=a+34,t=30+i*2,h=44+i*3;
+  o+=S(`M${600-a} ${y}H${600+a}L${600+b} ${y+t}H${600-b}z`,40+i*-90,y,.2,.4)+S(box(600-b,y+t,2*b,9),40-i*90,y+t,.05)+S(box(600-b+8,y+t+9,2*b-16,h),30-i*130,y+t,-.3)+R(600-b+8,y+t+9,2*b-16,9,"#0005");y+=t+9+h}
+ for(const x of[150,1050])o+=`<ellipse cx="${x}" cy="800" rx="92" ry="14" fill="#0003"/><circle cx="${x}" cy="610" r="88" fill="#3d5f41"/><circle cx="${x-26}" cy="584" r="46" fill="#4b7150"/>`+P(`M${x-58} 680h116l-15 120h-86z`,"#3b3b38");return o},
+r(){let o=R(0,0,1200,740,"#ded8cb")+R(0,730,1200,170,"#a98a66");for(let y=770;y<900;y+=44)o+=R(0,y,1200,2,"#0002");
+ o+=R(0,712,1200,18,"#f4f0e7");
+ o+=P("M940 0v735l26-10V0z","#0002")+S(box(260,0,680,735),40,0,0,1,1.12)+P(box(260,0,680,735),"url(#pd)");
+ o+=R(394,316,412,272,"#111")+R(408,330,384,244,"#1b0f0a")+`<path d="M420 574q0-110 180-110t180 110z" fill="#ff7a1a" opacity=".28"/>`;
+ o+=P("M470 556c-10-60 34-74 30-132 36 26 40 60 36 82 22-24 26-70 14-110 60 34 70 90 62 118 16-12 22-30 20-50 40 34 36 74 24 92z","#f58a1f")+P("M520 556c-6-36 20-46 20-78 22 18 26 38 22 52 14-14 18-32 14-52 30 22 34 58 24 78z","#ffd55c");
+ o+=R(440,548,320,20,"#3d2616","rx='10'")+R(480,534,240,18,"#53351f","rx='9'");
+ o+=S("M230 690H970l50 62H180z",-30,690,.14,.35)+S(box(180,752,840,34),-30,752,-.18)+P("M180 786h840l20 16H160z","#0003");
+ o+=P("M60 735V560q0-26 26-26h34q26 0 26 26v84h70v91z","#2d4837")+R(70,735,12,34,"#5b3d25")+R(196,735,12,34,"#5b3d25");
+ o+=P("M1090 700c-8-120-66-140-74-230 54 30 74 90 80 140-4-90 20-160 66-190 4 90-44 150-50 280z","#4f7350")+P("M1040 690h104l-14 92h-76z","#ece7dc");return o},
+p(){let o=R(0,0,1200,480,"#d7dedb")+P("M0 300q90-60 190-24t210-14 210 6 220-14 190 10 180-10V520H0z","#5e7a62")+P("M0 380q120-40 260-14t300-6 320 4 320-10V560H0z","#3f5c45")+R(0,500,1200,400,"#7d9468");
+ const H={r:"M380 230H820V640H380z",v:"M380 262C450 200 520 200 600 232S760 262 820 214V640H380z",s:"M380 318L820 208V640H380z"}[tv];
+ o+=P(H,"#0004",'transform="translate(18 6)"')+S(H,120,196)+P(H,"url(#le)")+P(H,"none",'stroke="#fff5" stroke-width="3"');
+ o+=`<text x="600" y="452" text-anchor="middle" font-family="H,Georgia,serif" font-size="50" fill="#d9b25f" stroke="#0007" stroke-width="5" paint-order="stroke">Vzpomínáme</text>`;
+ o+=S("M330 628H870l12 22H318z",60,628,.14,.4)+S(box(318,650,564,34),60,650,-.12);
+ o+=P("M190 846h820l30 22H160z","#0004")+S("M292 684H908l96 116H196z",0,684,.1,.5)+P("M292 684H908l96 116H196z","url(#le)")+S(box(196,800,808,46),0,800,-.24);
+ o+=`<ellipse cx="410" cy="752" rx="42" ry="8" fill="#0005"/>`+R(380,690,60,58,"#a3222f","rx='8'")+R(376,676,68,16,"#3a3a38","rx='5'")+P("M394 676q16-30 32 0z","#3a3a38");
+ for(const[x,y,r]of[[760,700,17],[790,690,19],[822,702,17],[776,720,16],[808,722,17]])o+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fbfaf5"/><circle cx="${x}" cy="${y}" r="${r*.35}" fill="#e6bf4a"/>`;
+ return o+P("M738 726h106l-14 38h-78z","#3f5c45")}};
+let job=0;
+function kresli(){const j=++job,im=new Image,u=`kamen/${ka.f}.jpg`;im.onload=im.onerror=()=>{if(j!=job)return;pn=0;defs="";const t=Sc[co]();
+ $("#sv").innerHTML=`<svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${C[co][1]}, kámen ${ka.n}"><defs><g id="kv"><image href="${u}" width="1100" height="${ka.h}" preserveAspectRatio="none"/><image href="${u}" width="1100" height="${ka.h}" preserveAspectRatio="none" transform="translate(0 ${ka.h*2}) scale(1 -1)"/></g><linearGradient id="le" x1="0" y1="0" x2="1" y2="1"><stop offset=".15" stop-color="#fff" stop-opacity="0"/><stop offset=".4" stop-color="#fff" stop-opacity=".2"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="pd" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-opacity="0"/><stop offset="1" stop-opacity=".28"/></linearGradient><linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop stop-opacity=".35"/><stop offset="1" stop-opacity="0"/></linearGradient>${defs}</defs>${t}</svg>`};im.src=u}
+function stav(){$$(".co button").forEach(b=>b.ariaPressed=b.value==co);$$(".vz button").forEach(b=>b.ariaPressed=b.value==ka.n);$$(".tv button").forEach(b=>b.ariaPressed=b.value==tv);
+ $(".tv").hidden=co!="p";$(".jm b").textContent=ka.n;const p=C[co][1]+(co=="p"?", tvar "+T[tv].toLowerCase():"");$(".jm span").textContent=p;
+ $("#co").value=C[co][1];$("#ka").value=ka.n;souhrn();kresli()}
+function souhrn(){const k=K.find(x=>x.n==$("#ka").value);$(".po .v i").style.backgroundImage=k?`url(kamen/${k.f}-m.jpg)`:"";$(".po .v i").style.display=k?"":"none";$(".po .v b").textContent=$("#co").value+(k?", "+k.n:"")}
+$(".co").innerHTML=Object.entries(C).map(([k,v])=>`<button type="button" value="${k}">${v[0]}</button>`).join("");
+$(".tv").innerHTML=Object.entries(T).map(([k,v])=>`<button type="button" value="${k}">${v}</button>`).join("");
+$(".ton").innerHTML=[["","Všechny"],["s","Světlé"],["t","Tmavé"],["b","Barevné"]].map(([k,v])=>`<button type="button" value="${k}" aria-pressed="${!k}">${v}</button>`).join("");
+function vz(){$(".vz").innerHTML=K.filter(k=>!ton||k.o==ton).map(k=>`<button type="button" value="${k.n}" title="${k.n}" aria-label="${k.n}" aria-pressed="${k==ka}" style="background-image:url(kamen/${k.f}-m.jpg)"></button>`).join("")}
+vz();
+$("#co").innerHTML=[...Object.values(C).map(v=>v[1]),"Koupelna","Parapety","Obklad nebo dlažba","Zahrada","Oprava kamene","Něco jiného"].map(v=>`<option>${v}</option>`).join("");
+$("#ka").innerHTML="<option>Poraďte mi</option>"+K.map(k=>`<option>${k.n}</option>`).join("");
+$(".co").onclick=e=>{const b=e.target.closest("button");if(b){co=b.value;stav()}};
+$(".vz").onclick=e=>{const b=e.target.closest("button");if(b){ka=K.find(k=>k.n==b.value);stav()}};
+$(".tv").onclick=e=>{const b=e.target.closest("button");if(b){tv=b.value;stav()}};
+$(".ton").onclick=e=>{const b=e.target.closest("button");if(b){ton=b.value;$$(".ton button").forEach(x=>x.ariaPressed=x==b);vz()}};
+$("#co").onchange=$("#ka").onchange=souhrn;
+$$("[data-co]").forEach(a=>a.onclick=()=>{$("#co").value=a.dataset.co;$("#ka").value="Poraďte mi";souhrn()});
+const G=[["kuchyn1","Kuchyně","Ostrůvek z výrazného kamene",1080,830],["schody1","Schody","Obložené schody v domě",1100,825],["koupelna1","Koupelny","Koupelna v černé a bílé",1100,732],["schody2","Schody","Vstupní schody ze světlého kamene",768,1024],["krb2","Krby a stěny","Kamenná stěna v obýváku",1100,535],["kuchyn2","Kuchyně","Tmavá deska na ostrůvku",1080,1080],["krb1","Krby a stěny","Krb obložený až ke stropu",619,1100],["zahrada1","Zahrada","Lavička do zahrady",1080,1080],["koupelna2","Koupelny","Obklad kolem vany",1100,732],["kuchyn3","Kuchyně","Prosvícený kámen v baru",1080,1080],["hrob3","Hřbitov","Dvojhrob",1100,825],["zahrada2","Zahrada","Deska venkovní kuchyně",1024,768],["hrob1","Hřbitov","Jednohrob s kamennou drtí",470,475],["rytina","Hřbitov","Rytý motiv",579,1024]];
+$(".fi").innerHTML=["Všechno",...new Set(G.map(g=>g[1]))].map((v,i)=>`<button type="button" aria-pressed="${!i}">${v}</button>`).join("");
+function ga(f){$(".ga").innerHTML=G.filter(g=>f=="Všechno"||g[1]==f).map(g=>`<figure><img src="img/${g[0]}.jpg" alt="${g[2]}" width="${g[3]}" height="${g[4]}" loading="lazy"><figcaption>${g[2]}</figcaption></figure>`).join("")}ga("Všechno");
+$(".fi").onclick=e=>{const b=e.target.closest("button");if(b){$$(".fi button").forEach(x=>x.ariaPressed=x==b);ga(b.textContent)}};
+$("form").onsubmit=e=>{e.preventDefault();const v=i=>$("#"+i).value.trim(),c=v("co")+(v("co")=="Pomník"?" (tvar "+T[tv].toLowerCase()+")":"");
+ const t=["Dobrý den, mám zájem o: "+c,"Kámen: "+(v("ka")=="Poraďte mi"?"prosím o radu":v("ka")),v("ro")&&"Rozměry: "+v("ro"),v("ob")&&"Obec: "+v("ob"),v("zp"),v("jn")+", tel. "+v("te")].filter(Boolean).join("\n"),a=document.createElement("a");
+ a.href=e.submitter?.value=="sms"?"sms:+420602168707?&body="+encodeURIComponent(t):"mailto:kamenictvi@jatvar.cz?subject="+encodeURIComponent("Poptávka: "+v("co"))+"&body="+encodeURIComponent(t);a.click()};
+const d=new Date;$("#dov").hidden=!(d>=new Date(2026,11,23)&&d<new Date(2027,0,5));
+stav();
+</script>
+</body></html>
